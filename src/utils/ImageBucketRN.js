@@ -8,10 +8,8 @@ import { hideLoader, showLoader } from "../actions";
 // ✅ IMPORT YOUR LOADER ACTIONS
 
 // ✅ CONSTANTS
-export const IMG_UPLOAD_URL =
-  "https://swapi.dev.nidhi.apcfss.in/socialwelfaredms/user-defined-path/file-upload/";
-export const IMG_DOWNLOAD_URL =
-  "https://swapi.dev.nidhi.apcfss.in/socialwelfaredms/user-defined-path/file-download/";
+  export const  IMG_UPLOAD_URL = "https://api.apfd.apcfss.in/socialwelfaredms/user-defined-path/file-upload/bucket/documents.socialwlfare.apcfss.in/";
+export const IMG_DOWNLOAD_URL = "https://api.apfd.apcfss.in/socialwelfaredms/user-defined-path/file-download/bucket/documents.socialwlfare.apcfss.in/";
 
 const SUPPORTED_FORMATS = [
   "image/jpg",
